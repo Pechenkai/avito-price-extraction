@@ -1,0 +1,21 @@
+{
+  "provenance": "audit snapshot of the supplied adapter and saved dev scores; training did not persist cryptographic linkage",
+  "split": {
+    "n_splits": 5,
+    "fold": 0,
+    "random_state": 42,
+    "group": "chat_id",
+    "stratify": "has_price",
+    "dev_rows": 3976
+  },
+  "train_sha256": "5a6312e4e1d2df940e194647ea6775b120170caf9e820641b8490e01b34e3d70",
+  "dev_scores_sha256": "a28a40cce24186b4fe88164531c7f012033ddd7449fd1cb594a2fa6409dd2392",
+  "checkpoint_sha256": {
+    "adapter_config.json": "25a1f6571df4887163550b37f1d8650d270bacd2d148f191966b78b6db215488",
+    "adapter_model.safetensors": "57e11f859d0f8f56cc47c1d3470c25257c74c82db1fa56af74bcdebd4c7f212c",
+    "tokenizer.json": "750ee2771314a5cdbcf3045ba55079ba9b08d88a3a7cf1472b31fef74faa9285",
+    "tokenizer_config.json": "9f0c2c65a70ea18113ffa2e717103e7210ea826e7acc3442b69b346686b55a48"
+  },
+  "base_revision_recorded_at_training": null,
+  "base_revision_used_for_replay": "05f37a2ca9e333fd18f30cd0c96c68d274793c69"
+}
